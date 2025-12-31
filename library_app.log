@@ -1,0 +1,24 @@
+2025-10-16 16:54:47,013 - INFO - Script started
+2025-10-16 16:54:47,013 - INFO - Log file location: E:\Library_Management_Distribution\Library_Management_Distribution\library_app.log
+2025-10-16 16:54:47,014 - INFO - Application starting
+2025-10-16 16:54:47,176 - INFO - Starting Library Management System
+2025-10-16 16:54:47,176 - INFO - Setting up database configuration
+2025-10-16 16:54:47,177 - INFO - Database configuration loaded from external file
+2025-10-16 16:54:54,870 - ERROR - Error during initialization: Too early to create variable: no default root window
+2025-10-16 16:54:57,889 - CRITICAL - Critical error in main: Too early to create variable: no default root window
+2025-10-16 16:57:52,682 - INFO - Script started
+2025-10-16 16:57:52,683 - INFO - Log file location: E:\Library_Management_Distribution\Library_Management_Distribution\library_app.log
+2025-10-16 16:57:52,683 - INFO - Application starting
+2025-10-16 16:57:52,822 - INFO - Starting Library Management System
+2025-10-16 16:57:52,822 - INFO - Setting up database configuration
+2025-10-16 16:57:52,823 - INFO - Database configuration loaded from external file
+2025-10-16 16:58:05,182 - ERROR - Error during initialization: Too early to create variable: no default root window
+2025-10-16 16:58:07,968 - CRITICAL - Critical error in main: Too early to create variable: no default root window
+2025-10-16 16:58:27,734 - INFO - Script started
+2025-10-16 16:58:27,734 - INFO - Log file location: E:\Library_Management_Distribution\Library_Management_Distribution\library_app.log
+2025-10-16 16:58:27,734 - INFO - Application starting
+2025-10-16 16:58:27,835 - INFO - Starting Library Management System
+2025-10-16 16:58:27,835 - INFO - Setting up database configuration
+2025-10-16 16:58:27,836 - INFO - Database configuration loaded from external file
+2025-10-16 16:58:39,764 - ERROR - Error during initialization: Too early to create variable: no default root window
+2025-10-16 16:58:42,062 - CRITICAL - Critical error in main: Too early to create variable: no default root window

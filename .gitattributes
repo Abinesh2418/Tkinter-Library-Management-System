@@ -1,0 +1,13 @@
+# Git Large File Storage (LFS)
+*.exe filter=lfs diff=lfs merge=lfs -text
+
+# Binary files
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary
+
+# Archives
+*.zip binary
+*.tar.gz binary
+*.rar binary
