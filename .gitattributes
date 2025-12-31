@@ -11,3 +11,6 @@
 *.zip binary
 *.tar.gz binary
 *.rar binary
+
+# SQL files - normalize line endings
+*.sql text eol=lf
